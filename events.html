@@ -43,16 +43,16 @@
                     <form action="/services" method="post">
                     <fieldset>
                         <legend>Personal information</legend>
-                        <input type="text" name="full_name" id="full_name" required minlength="3" maxlength="30"
+                        <input type="text" name="full_name" id="full_name" required minlength="3" maxlength="35"
                         pattern="[A-Za-z ]+" title="Enter a valid fulll name">
                         <label for="text">Full Name</label>
                         <br>
-                        <input type="email" name="email_address" id="email_address" required minlength="3" max="50"
+                        <input type="email" name="email_address" id="email_address" required minlength="3" max="40"
                         pattern="[A-Za-z_.-]+" title="Enter email as johndoe@example.com">
                         <label for="email">Email Address</label>
                         <br>
                         <input type="tel" name="phone_number" id="phone_number" required min="1" max="10"
-                        pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Enter phone number as (123)-456-7890">
+                        pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Enter phone number as 123-456-7890">
                         <label for="tel">Phone Number</form></label>
                         <button type="submit">Submit</button>
                     </fieldset>
