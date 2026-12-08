@@ -1,0 +1,24 @@
+*,
+*::before,
+*::after {
+box-sizing: border-box;
+}
+body{ margin: 0; line-height: 1.5; background-color: #afd2e5;
+ font-family: 'Times New Roman', Arial, sans-serif
+}
+h1{font-size: 38px; font-weight: 900; background-color: #dfa837; 
+text-align: center; border: 2px solid black;
+padding: 12px;
+}
+h2{background-color: #dfa837; padding: 8px 12px;
+border: 2px solid black;
+}
+h3{background-color: #f9e99f; padding: 6px 12px;
+}
+/* the live server is currently opened into a 355.20px window*/
+/*the two images I have displayed in the index page do not look good 
+maybe I can use block-line for one of them and a inline-block for the other one
+I want the our mission text to be next to the the yoga pose somehow*/
+img{
+    display: block;
+}

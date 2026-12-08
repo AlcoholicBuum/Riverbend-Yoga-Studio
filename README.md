@@ -17,3 +17,4 @@ fieldset and legend element grouping related inputs. Personal information; Full 
 built-in validation attributes for the form element. Required, input, and patterns are all present within the form element.
 lang attribute on the html element. all documents are structured correctly and contain a lang attribute in the html code across all pages.
 semantic header, nav, main, and footer across all pages. navigation is included across all pages via primary header navigation and secondary header navigation. a main element is included within the body element across all pages.
+Started CSS document. 
