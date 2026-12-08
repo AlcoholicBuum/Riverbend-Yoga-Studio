@@ -11,7 +11,7 @@ text-align: center; border: 2px solid black;
 padding: 12px;
 }
 h2{background-color: #dfa837; padding: 8px 12px;
-border: 2px solid black;
+border: 2px solid black; text-align: center;
 }
 h3{background-color: #f9e99f; padding: 6px 12px;
 }
@@ -20,5 +20,29 @@ h3{background-color: #f9e99f; padding: 6px 12px;
 maybe I can use block-line for one of them and a inline-block for the other one
 I want the our mission text to be next to the the yoga pose somehow*/
 img{
-    display: block;
+    display: block; max-width: 100%; margin: 0 auto;
+}
+/* class selectors */
+.important{
+    text-transform: uppercase; font-weight: 700;
+}
+
+/* end */
+a:link{
+    color: #739540; text-decoration: none;
+}
+a:visited{
+    color: red;
+}
+a:hover{
+    text-decoration: underline; color:#739540;
+}
+a:focus{
+    color: #739540; outline: 2.5px solid #739540;
+}
+a:active{
+    color: black;
+}
+body{
+    display:flex;
 }
