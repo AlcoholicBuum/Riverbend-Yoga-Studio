@@ -13,20 +13,29 @@ padding: 12px;
 h2{background-color: #dfa837; padding: 8px 12px;
 border: 2px solid black; text-align: center;
 }
-h3{background-color: #f9e99f; padding: 6px 12px;
+h3{background-color: #f9e99f; padding: 8px 12px;
+border: 2px solid black; text-align: center;
+}
+
+figcaption{
+    text-align: center;
 }
 /* the live server is currently opened into a 355.20px window*/
 /*the two images I have displayed in the index page do not look good 
 maybe I can use block-line for one of them and a inline-block for the other one
 I want the our mission text to be next to the the yoga pose somehow*/
 img{
-    display: block; max-width: 100%; margin: 0 auto;
+    display: block; max-width: 100%; height: auto; margin: 0 auto;
 }
 /* class selectors */
 .important{
     text-transform: uppercase; font-weight: 700;
 }
-
+.container-1{
+    display: flex; flex-direction: column; justify-content: center;
+    align-items: center; width: 80%; margin: 0 auto;
+    max-width: 455px;
+}
 /* end */
 a:link{
     color: #739540; text-decoration: none;
@@ -42,7 +51,4 @@ a:focus{
 }
 a:active{
     color: black;
-}
-body{
-    display:flex;
 }
