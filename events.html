@@ -5,34 +5,41 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device width. initial-scale=1.0">
         <title>Events</title>
+        <link rel="stylesheet" href="css/styles.css">
         <!--Copy this layout and paste it in the other htmls-->
     </head>
     <body>
         <header>
-            <nav aria-label="primary navigation-header">
-                <ul><a href="about.html">Learn More About Riverbend Yoga Studio</a></ul>
-                <ul><a href="services.html">Learn More About Riverbend Yoga Services</a></ul>
-                <ul><a href="index.html">Return To The Riverbend Yoga Studio Homepage</a></ul>
+            <nav aria-label="primary navigation-header" class="container-3">
+                <a href="about.html">About Page</a>
+                <a href="services.html">Services Page</a>
+                <a href="index.html">Homepage</a>
             </nav>
         </header>
         <main>
             <section>
+                <div class="container-1">
                 <h1>Riverbend Monthly Workshops.</h1>
                     <figure>
                         <picture>
                         <img src="media/yoga-workshop_c.png"
                         alt="Photo of one of the Sunday workshops"
-                        width="720" height="480">
+                        width="720" height="560">
                         <source srcset="media/yoga-workshop_c.png" media="(min-width: 800px)">
                         <source srcset="media/yoga-workshop_c.png"  media="(min-width: 500px">
                         <figcaption>Multiple new attendees who signed up for last week is workshop.</figcaption>
                         </picture>
                     </figure>
                         <h2>Riverbend Yoga Studio offers three different kinds of workshops throughout the month.
-                        Held on the first three Sundays of every month at 10:00 a.m. MST. These workshops provide important
-                        information about the classes available. They are 2 hours long but they are free so reserve and request
-                        a spot soon. Newcomers must sign up for their interested workshop first before they can attend classes.
-                        Class sign ups and payment are done in person at Riverbend Yoga Studio.</h2>
+                        Held on the first three Sundays of every month at 10:00 a.m. MST. 
+                        <br>
+                        <h3>These workshops provide importantinformation about the classes available. 
+                        They are 2 hours long but they are free so reserve and request a spot soon.
+                        <br>
+                        <br>
+                        Newcomers must sign up for their interested workshop first before they can attend classes.
+                        Class sign ups and payment are done in person at Riverbend Yoga Studio.</h3>
+                </div>
                     <audio src="media/yoga-breathing_c.mp3" controls
                         preload="metadata"
                         loop muted>
@@ -41,7 +48,7 @@
                         Your browser cannot play this sound.
                     </audio>
                     <form action="/services" method="post">
-                    <fieldset>
+                    <fieldset class="container-5">
                         <legend>Personal information</legend>
                         <input type="text" name="full_name" id="full_name" required minlength="3" maxlength="35"
                         pattern="[A-Za-z ]+" title="Enter a valid fulll name">
@@ -57,7 +64,7 @@
                         <button type="submit">Submit</button>
                     </fieldset>
                         <br>
-                    <fieldset>
+                    <fieldset class="container-5">
                         <legend>Workshop Interest</legend>
                         <input type="radio" name="workshop" value="Gentle">Gentle Workshop
                         <br>
@@ -69,10 +76,10 @@
             </section>
         </main>
         <footer>
-            <nav aria-label="secondary navigation-footer">
-                <ul><a href="about.html">Learn More About Riverbend Yoga Studio</a></ul>
-                <ul><a href="services.html">Learn More About Riverbend Yoga Services</a></ul>
-                <ul><a href="index.html">Return To The Riverbend Yoga Studio Homepage</a></ul>
+            <nav aria-label="secondary navigation-footer" class="container-3">
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="index.html">Homepage</a>
                 </nav>
         </footer>
     </body>
