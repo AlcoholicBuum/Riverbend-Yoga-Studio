@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html>
-    <html lang="en"></html>
+    <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device width. initial-scale=1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Events</title>
         <link rel="stylesheet" href="css/styles.css">
         <!--Copy this layout and paste it in the other htmls-->
@@ -11,9 +11,9 @@
     <body>
         <header>
             <nav aria-label="primary navigation-header" class="container-3">
-                <a href="about.html">About Page</a>
-                <a href="services.html">Services Page</a>
-                <a href="index.html">Homepage</a>
+                <a href="about.html" class="button-link">About Page</a>
+                <a href="services.html" class="button-link">Services Page</a>
+                <a href="index.html" class="button-link">Homepage</a>
             </nav>
         </header>
         <main>
@@ -30,15 +30,15 @@
                         <figcaption>Multiple new attendees who signed up for last week is workshop.</figcaption>
                         </picture>
                     </figure>
-                        <h2>Riverbend Yoga Studio offers three different kinds of workshops throughout the month.
-                        Held on the first three Sundays of every month at 10:00 a.m. MST. 
+                        <p>Riverbend Yoga Studio offers three different kinds of workshops throughout the month.
+                        Held on the first three Sundays of every month at 10:00 a.m. MST.</p>
                         <br>
-                        <h3>These workshops provide importantinformation about the classes available. 
+                        <p>These workshops provide important information about the classes available. 
                         They are 2 hours long but they are free so reserve and request a spot soon.
                         <br>
                         <br>
                         Newcomers must sign up for their interested workshop first before they can attend classes.
-                        Class sign ups and payment are done in person at Riverbend Yoga Studio.</h3>
+                        Class sign ups and payment are done in person at Riverbend Yoga Studio.</p>
                 </div>
                     <audio src="media/yoga-breathing_c.mp3" controls
                         preload="metadata"
@@ -47,39 +47,46 @@
                         <source src="media/yoga-breathing_c.mp3" type="audio/ogg">
                         Your browser cannot play this sound.
                     </audio>
-                    <form action="/services" method="post">
-                    <fieldset class="container-5">
+                    <form action="/services" method="post" class="container-5">
+                    <fieldset class="container-5-fieldset">
+                        <legend>Workshop Interest</legend>
+                        <div class="radio-options">
+                        <input type="radio" name="workshop" value="Gentle">Gentle Workshop
+                        </div>
+                        <br>
+                        <div class="radio-options">
+                        <input type="radio" name="workshop" value="Vinyasa">Vinyasa Workshop
+                        </div>
+                        <br>
+                        <div class="radio-options">
+                        <input type="radio" name="workshop" value="Restorative">Restorative Workshop
+                        </div>
+                    </fieldset>
+                    <fieldset class="container-5-fieldset">
                         <legend>Personal information</legend>
                         <input type="text" name="full_name" id="full_name" required minlength="3" maxlength="35"
                         pattern="[A-Za-z ]+" title="Enter a valid fulll name">
-                        <label for="text">Full Name</label>
+                        <label for="full_name">Full Name</label>
                         <br>
                         <input type="email" name="email_address" id="email_address" required minlength="3" max="40"
-                        pattern="[A-Za-z_.-]+" title="Enter email as johndoe@example.com">
-                        <label for="email">Email Address</label>
+                        pattern="[A-Za-z0-9._-]" title="Enter email as johndoe@example.com">
+                        <label for="email_address">Email Address</label>
                         <br>
                         <input type="tel" name="phone_number" id="phone_number" required min="1" max="10"
                         pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Enter phone number as 123-456-7890">
-                        <label for="tel">Phone Number</form></label>
+                        <label for="phone_number">Phone Number</label>
+                       <div class="container-5"> 
                         <button type="submit">Submit</button>
-                    </fieldset>
-                        <br>
-                    <fieldset class="container-5">
-                        <legend>Workshop Interest</legend>
-                        <input type="radio" name="workshop" value="Gentle">Gentle Workshop
-                        <br>
-                        <input type="radio" name="workshop" value="Vinyasa">Vinyasa Workshop
-                        <br>
-                        <input type="radio" name="workshop" value="Restorative">Restorative Workshop
+                        </div>
                     </fieldset>
                     </form>
             </section>
         </main>
         <footer>
             <nav aria-label="secondary navigation-footer" class="container-3">
-                <a href="about.html">About</a>
-                <a href="services.html">Services</a>
-                <a href="index.html">Homepage</a>
+                <a href="about.html" class="button-link">About</a>
+                <a href="services.html" class="button-link">Services</a>
+                <a href="index.html" class="button-link">Homepage</a>
                 </nav>
         </footer>
     </body>

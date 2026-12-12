@@ -23,12 +23,14 @@ figcaption{
     text-align: center;
 }
 p{
-    font-size: 16.5px;
+    font-size: 16.5px; background-color: #739540; padding: 8px 12px;
+border: 2px solid black; text-align: center;
 }
 /* the live server is currently opened into a 355.20px window*/
 /*the two images I have displayed in the index page do not look good 
 maybe I can use block-line for one of them and a inline-block for the other one
 I want the our mission text to be next to the the yoga pose somehow*/
+/* 725px is the breakpoint for */
 img{
     display: block; max-width: 100%; height: auto; margin: 0 auto;
 }
@@ -65,21 +67,31 @@ in the about.html document */
     align-items: flex-start; text-align: left; max-width: 455px;
     width: 80%; margin: 0 auto; font-size: 18px;
 }
-/* container 5 was created for the forms and inputs elements */
+/* container 5 was created for the forms, radio options, and inputs elements
+the content within this flex box was really abnormal and stretched */
 .container-5{
     display: flex; flex-direction: column; margin: 0 auto; 
-    justify-content: space-evenly;
-    padding: 10px; width: 80%;
+    gap: 8px; flex-wrap: wrap; align-items: stretch;
+    padding: 5px; width: 80%;
 }
-/* nav-link was an attempt to make a new nav bar flexbox container
-but I did not like it*/
-.nav-link{
+.container-5-fieldset{
+    display: flex; flex-direction: column; margin: 0 auto; 
+    gap: 8px; flex-wrap: wrap; align-items: flex-start;;
+    padding: 12px; width: 80%;
+}
+.radio-options{
+    display: flex; flex-direction: row; margin: 0 auto; 
+    gap: 8px; flex-wrap: wrap; align-items: center;
+    padding: 12px; width: 80%;
+}
+.button-link{
     display: inline-block; padding: 12px 24px;
-    text-decoration: none;color: black; font-size: 18px;
-    transition: background-color o.3s, color 0.3s;
-    max-width: 100%;
+    text-decoration: none; color: black; font-size: 18px;
+    transition: background-color 0.3s, color 0.3s;
+    max-width: 100%; background-color: #dfa837; border-radius: 8px;
 }
-/* end */
+
+/* links */
 a:link{
     color: #739540; text-decoration: none; cursor: pointer;
 }
@@ -95,6 +107,7 @@ a:focus{
 a:active{
     color: black;
 }
+/* container pseudo classes */
 .container-3:hover{
     background-color: #f9e99f;
 }
@@ -104,6 +117,10 @@ a:active{
 .container-3:active{
     background-color: #dfa837;
 }
+.button-link:hover{
+    background-color: #afd2e5; color: black;
+}
+/*stylized elements */
 input[type="text"],input[type="email"],
 input[type="tel"]{
     border: #dfa837 solid 3px; font-family: inherit;
@@ -111,8 +128,11 @@ input[type="tel"]{
 }
 legend{
     font-family: inherit; font-size: 20px; background-color: #f9e99f;
-    font-weight: 550; text-align: center;
+    font-weight: 550; text-align: center; bottom: margin -10px;
 }
 input[type="radio"]{
     font-family: inherit;
+}
+audio{
+    margin: 20px; max-width: 100%; display: block; margin-left: auto; margin-right: auto;
 }
