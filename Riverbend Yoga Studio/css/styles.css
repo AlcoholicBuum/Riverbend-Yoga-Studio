@@ -24,8 +24,9 @@ figcaption{
 }
 p{
     font-size: 16.5px; background-color: #739540; padding: 8px 12px;
-border: 2px solid black; text-align: center;
+border: 2px solid black; text-align: center; margin-top: -21px;
 }
+
 /* the live server is currently opened into a 355.20px window*/
 /*the two images I have displayed in the index page do not look good 
 maybe I can use block-line for one of them and a inline-block for the other one
@@ -54,6 +55,11 @@ to provide a better reading experience for the client*/
     display: block; width: 80%; max-width: 455px; margin: 0 auto;
     font-size: 16.5px;
 }
+/*contianer 2-2 was created for the ordered and unordered lists in the about page*/
+.container-2-2{
+    display: flex; flex-direction: column; width: 80%; max-width: 455px; margin: 0 auto;
+    font-size: 16.5px; text-align: start; text-wrap: wrap; padding:1em; margin-top: -21px;
+}
 /* container 3 is for nav areas and nav link */
 .container-3{
     display: flex; flex-direction: row; justify-content: space-between;
@@ -63,9 +69,9 @@ to provide a better reading experience for the client*/
 /* container 4 was specially created for Kimberly Hopkins is bio box
 in the about.html document */
 .container-4{
-    display: flex; flex-direction: column; justify-content: center;
-    align-items: flex-start; text-align: left; max-width: 455px;
-    width: 80%; margin: 0 auto; font-size: 18px;
+    display: flex; flex-direction: row; justify-content: flex-start;
+    align-items: flex-end; text-align: left; max-width: 300px;
+    width: 80%; margin: 0 auto; font-size: 18px; padding: 1em;
 }
 /* container 5 was created for the forms, radio options, and inputs elements
 the content within this flex box was really abnormal and stretched */
@@ -135,4 +141,11 @@ input[type="radio"]{
 }
 audio{
     margin: 20px; max-width: 100%; display: block; margin-left: auto; margin-right: auto;
+}
+video{
+    margin: 20px; max-width: 100%; display: block; margin-left: auto; margin-right: auto;
+}
+button{
+    margin: 20px; max-width: 100%; display: block; margin-left: auto; margin-right: auto;
+    background-color: #dfa837; color: white; padding: 12px 24px;
 }
