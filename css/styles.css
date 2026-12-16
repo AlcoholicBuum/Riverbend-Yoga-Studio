@@ -8,26 +8,26 @@ body{ margin: 0; line-height: 1.5; background-color: #afd2e5;
 }
 h1{font-size: 28px; font-weight: 900; background-color: #dfa837; 
 text-align: center; border: 2px solid black;
-padding: 12px;
+padding: 12px; font-family: 'Times New Roman';
 }
 h2{background-color: #dfa837; padding: 8px 12px;
-border: 2px solid black; text-align: center;
+border: 2px solid black; text-align: center; font-family: 'Times New Roman';
 }
 h3{background-color: #f9e99f;
-border: 2px solid black; text-align: center;
+border: 2px solid black; text-align: center; font-family: Arial;
 }
 h4{background-color: #739540; padding: 8px 12px;
-border: 2px solid black; text-align: center;
+border: 2px solid black; text-align: center; font-family: Arial;
 }
 figure{
     inline-size: fit-content; margin-inline: auto;
 }
 figcaption{
-    text-align: center; contain: inline-size;
+    text-align: center; contain: inline-size; font-family: Arial;
 }
 p{
     background-color: #739540; padding: 8px 12px;
-border: 2px solid black; text-align: center;
+border: 2px solid black; text-align: center; font-family: Arial;
 }
 img{
      display: block; max-width: 100%; height: auto; margin: 0 auto;
