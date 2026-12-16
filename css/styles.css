@@ -57,7 +57,7 @@ img{
 }
 .container-index-4{
     display: flex; flex-direction: column; justify-content: center;
-    align-items: center; padding: 1em;
+    align-items: center; padding: 1em; font-size: 16.5px;
 }
 /* container-about-1 and subsequent about containers are for the about page*/
 .container-about-1{
@@ -74,14 +74,38 @@ img{
 }
 .container-about-4{
     display: flex; flex-direction: column; justify-content: center;
-    align-items: center; padding: 1em; gap: 1em;
+    align-items: center; padding: 1em; gap: 1em; font-size: 16.5px;
 }
 .container-about-5{
     display: flex; flex-direction: column; padding: 1em; gap: 1em; 
     background-color: #739540; border: 3px solid black;
     justify-content: center; align-items: center; font-size: 17.5px;
 }
-
+/* container-services-1 and subsequent container-services containers are for the services page */
+.container-services-1{
+    display: flex; flex-direction: column; justify-content: center;
+    align-items: center; padding: 1em; gap: 1em;  font-size: 16.5px; 
+}
+.container-services-2{
+    display: flex; flex-direction: column; justify-content: center;
+    align-items: center; padding: 1em; gap: 1em;  font-size: 16.5px; 
+}
+.container-services-3{
+    display: flex; flex-direction: column; justify-content: center;
+    align-items: center; padding: 1em; gap: 1em;  font-size: 16.5px; 
+}
+/* container-events-1 and subsequent container-events containers are for the event page */
+.container-events-1{
+    display: flex; flex-direction: column; justify-content: center;
+    align-items: center; padding: 1em; gap: 1em;  font-size: 16.5px; 
+}
+.container-events-2{
+    display: flex; flex-direction: column; justify-content: center;
+    align-items: center; padding: 1em; gap: 1em;  font-size: 16.5px; 
+}
+.container-events-3{
+    display: inline-block; padding: 1em; gap: 1em; font-size: 16.5px; width: 80%;
+}
 /* container 3 is for nav areas and nav link */
 .container-3{
     display: flex; flex-direction: row; justify-content: space-between;
@@ -164,6 +188,16 @@ button{
     margin: 20px; max-width: 100%; display: block; margin-left: auto; margin-right: auto;
     background-color: #dfa837; color: white; padding: 12px 24px;
 }
+@media (max-width: 400px){
+    audio,video{
+        display: none;
+    }
+    .button-link{
+        display: inline; padding: 8x 20x; background-color: transparent;
+        text-decoration: underline;
+    }
+}
+
 @media (min-width: 960px) {
     img[src="media/yoga-logo_c.png"]{
         width: 100%; max-width: 500px; height: auto; display: block; margin: 0 auto;
@@ -195,7 +229,7 @@ button{
     }
     .container-about-2{
         display: inline-block; font-size: 20px; padding: 1em; border: 3px solid black;
-        border-radius: 12px; background-color: #f9e99f;
+        border-radius: 12px; background-color: #f9e99f; width: 30%;
     }
     .container-about-3{
         font-size: 20px; gap: .25em; padding: 1em; border: 3px solid black;
@@ -205,5 +239,20 @@ button{
         display: inline-block; margin: 0 auto;
         font-size: 20px; background-color: #dfa837; border: solid black 3px;
         border-radius: 12px;
+    }
+    .container-services-2{
+        display: flex; flex-direction: row; justify-content: center;
+        align-items: stretch; padding: 1em; gap: .25em; border: 3px solid black;
+        font-size: 20px; background-color: #f9e99f; border-radius: 12px; width: 60%;
+    }
+    .container-services-3{
+        display: flex; flex-direction: row; justify-content: center;
+        align-items: stretch; padding: 1em; gap: .25em; border: 3px solid black;
+        font-size: 20px; background-color: #dfa837; border-radius: 12px; width: 60%;
+    }
+    .container-events-2{
+        display: flex; flex-direction: row; justify-content: center;
+        align-items: stretch; padding: 1em; gap: .25em; border: 3px solid black;
+        font-size: 20px; background-color: #f9e99f; border-radius: 12px; width: 60%;
     }
 }
