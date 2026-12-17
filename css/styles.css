@@ -181,7 +181,7 @@ legend{
     font-weight: 550; text-align: center;
 }
 input[type="radio"]{
-    font-family: inherit; transform: scale(1.8);
+    font-family: inherit; transform: scale(1.8); cursor: pointer;
 }
 audio{
     margin: 20px; max-width: 100%; display: block; margin-left: auto; margin-right: auto;
