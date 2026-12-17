@@ -129,11 +129,16 @@ the content within this flex box was really abnormal and stretched */
     gap: 8px; flex-wrap: wrap; align-items: center;
     padding: 12px; width: 80%;
 }
+/* misc containers*/
 .button-link{
     display: inline-block; padding: 8px 20px;
     text-decoration: none; color: black; font-size: 16.5px;
     transition: background-color 0.3s, color 0.3s;
     max-width: 100%; background-color: #dfa837; border-radius: 8px;
+}
+.container-textarea{
+    display: flex; flex-direction: column; padding: 1em 0; margin: 0;
+    gap: 0.25em; width: 60%; font-family: inherit; height: auto; align-items: flex-start;
 }
 
 /* links */
@@ -176,7 +181,7 @@ legend{
     font-weight: 550; text-align: center;
 }
 input[type="radio"]{
-    font-family: inherit;
+    font-family: inherit; transform: scale(1.8);
 }
 audio{
     margin: 20px; max-width: 100%; display: block; margin-left: auto; margin-right: auto;
@@ -187,6 +192,14 @@ video{
 button{
     margin: 20px; max-width: 100%; display: block; margin-left: auto; margin-right: auto;
     background-color: #dfa837; color: white; padding: 12px 24px;
+}
+textarea{
+    width: 100%; box-sizing: border-box; font-family: inherit; background-color: #f9e99f;
+    color: black; border: 3px solid black; font-size: 16.5px;
+}
+label{
+    font-family: inherit; font-size: 16.5px; background-color: #f9e99f;
+    font-weight: 550;
 }
 @media (max-width: 420px){
     audio,video{

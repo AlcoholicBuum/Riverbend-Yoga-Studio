@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<html>
     <html lang="en">
     <head>
         <meta charset="UTF-8">
@@ -65,6 +64,30 @@
                         </div>
                     </fieldset>
                     <fieldset class="container-5-fieldset">
+                        <legend>Experience Level</legend>
+                        <div class="radio-options">
+                        <input type="radio" name="experience" value="Beginner">Beginner Level
+                        </div>
+                        <br>
+                        <div class="radio-options">
+                        <input type="radio" name="experience" value="Intermediate">Intermediate Level
+                        </div>
+                        <br>
+                        <div class="radio-options">
+                        <input type="radio" name="experience" value="Advanced">Advanced Level
+                        </div>
+                    </fieldset>
+                    <fieldset class="container-5-fieldset">
+                        <legend>Preferred Contact Method</legend>
+                        <div class="radio-options">
+                        <input type="radio" name="contact-method" value="email">Email
+                        </div>
+                        <br>
+                        <div class="radio-options">
+                        <input type="radio" name="contact-method" value="telephone">Telephone
+                        </div>
+                    </fieldset>
+                    <fieldset class="container-5-fieldset">
                         <legend>Personal information</legend>
                         <input type="text" name="full_name" id="full_name" required minlength="3" maxlength="35"
                         pattern="[A-Za-z ]+" title="Enter a valid fulll name">
@@ -77,10 +100,15 @@
                         <input type="tel" name="phone_number" id="phone_number" required min="1" max="10"
                         pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Enter phone number as 123-456-7890">
                         <label for="phone_number">Phone Number</label>
-                       <div class="container-5"> 
+                    </fieldset>
+                    <div class="container-textarea">
+                        <label for="message">What Are Your Goals and Milestones</label>
+                        <textarea id="message" name="message" rows="10" cols="30" minlength="25" maxlength="600"
+                        placeholder="Tell Us About Yourself! (Optional)"></textarea>
+                    </div>
+                    <div class="container-5"> 
                         <button type="submit">Submit</button>
                         </div>
-                    </fieldset>
                     </form>
             </section>
         </main>
